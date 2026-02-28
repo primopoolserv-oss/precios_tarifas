@@ -9,7 +9,7 @@
 |-------------------|---------------|----------------------------------------------------|
 | Pequeña           |     $100      |                        $140                        |
 | Mediana           |     $110      |                        $160                        |
-| Grande            |     $120      |                        $190                        |
+| Grande            |     $120      |                        $200                        |
 
 **Incluye:**
 - Limpieza de superficie y fondo
@@ -39,7 +39,8 @@
 - Sistemas eléctricos: $100 (gratis si es cliente activo)
 
 ### Reparaciones Comunes
-- Cambio de bomba: desde $
+- Cambio de bomba: desde $ 800 (segun la bomba)
+- Cambio de motor de bomba: desde $ 500
 - Reparación de fugas: desde $150
 - Cambio de filtro: desde $300 (gratis si el cliente es activo y la compra del filtro va por este)
 - Reparación calentador: desde $500
@@ -58,6 +59,7 @@
 ## Formas de Pago
 - Efectivo
 - Transferencia bancaria
+- Zelle
 - Tarjeta de crédito/débito
 - Pago mensual anticipado
 
